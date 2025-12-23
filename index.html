@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles.css"/>
+    <link href="https://db.onlinewebfonts.com/c/e5d16575860e4632a408f9f988811250?family=F1809+Homer+W01+Regular" rel="stylesheet">
+    <title>Clue</title>
+</head>
+<body>
+    <div class="clue5-image">
+        <img src = "images/Telegraph.png" alt="Telegraph">
+    </div>
+    <div class= "clue5-morse">
+        <script src="https://lcwo.net/js/jscwlib.js"></script>
+        <div id="player"></div>  
+        <script>
+            var m = new jscw();
+            m.setWpm(20);
+            m.setEff(20);
+            m.setFreq(600);
+            m.setText("Attic");
+            m.renderPlayer('player', m);
+        </script>
+    </div>
+</body>
+</html>
